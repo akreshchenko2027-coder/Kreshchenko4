@@ -1,0 +1,9 @@
+# ninja log v6
+2	600	7942642669510984	Kreshchenko4_autogen/timestamp	f5bb56353003928f
+2	600	7942642669510984	Kreshchenko4_autogen/mocs_compilation.cpp	f5bb56353003928f
+2	600	7942642669510984	F:/qtdz/Kreshchenko4/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Kreshchenko4_autogen/timestamp	f5bb56353003928f
+2	600	7942642669510984	F:/qtdz/Kreshchenko4/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/Kreshchenko4_autogen/mocs_compilation.cpp	f5bb56353003928f
+606	2577	7942642670075795	CMakeFiles/Kreshchenko4.dir/Kreshchenko4_autogen/mocs_compilation.cpp.obj	5167973defae6c35
+632	2581	7942642670253255	CMakeFiles/Kreshchenko4.dir/main.cpp.obj	32d4b4ab911f30ae
+636	3033	7942642670253255	CMakeFiles/Kreshchenko4.dir/mainwindow.cpp.obj	65d05a84a73c8a31
+3033	3537	7942642694350918	Kreshchenko4.exe	db62b169cb107413

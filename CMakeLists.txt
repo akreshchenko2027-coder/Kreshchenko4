@@ -1,0 +1,19 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(Kreshchenko4 VERSION 0.1 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+find_package(Qt6 REQUIRED COMPONENTS Widgets)
+
+qt_standard_project_setup()
+
+qt_add_executable(Kreshchenko4
+    main.cpp
+    mainwindow.cpp
+    mainwindow.h
+)
+
+target_link_libraries(Kreshchenko4
+    PRIVATE Qt6::Widgets
+)
